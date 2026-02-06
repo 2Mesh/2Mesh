@@ -68,5 +68,4 @@ Mr. Robot - Elliot Alderson
 
 ------
 
-Credit: [Ctorw](https://github.com/CtorW)
-Last Edited on: 12/04/2005
+
