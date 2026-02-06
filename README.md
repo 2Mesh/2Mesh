@@ -23,7 +23,7 @@
 
 | Website | Programming |
 | ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=html,css,js,java"/> | <img src="https://skillicons.dev/icons?i=vscode,github"/> |
+| <img src="https://skillicons.dev/icons?i=html,css,js"/> | <img src="https://skillicons.dev/icons?i=vscode,github,java"/> |
 
 </div>
 
