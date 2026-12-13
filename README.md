@@ -74,6 +74,20 @@ organize, manage, and track reported issues efficiently.
 
 <img src="https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5" alt="GitHub Contributions Snake" width="100%" />
 
+
+<div align="center">
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=2Mesh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9&include_all_commits=true" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2Mesh&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9&langs_count=6" />
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com/?user=2Mesh&theme=github-dark&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=3FB950" />
+
+</div>
+
+
 </div>
 
 ---
